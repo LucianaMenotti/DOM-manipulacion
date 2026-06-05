@@ -1,0 +1,26 @@
+/* Estilos propios complementarios */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card-custom {
+  border-radius: 12px;
+  border: none;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Efecto hover en las cards de los personajes (Requisito Obligatorio) */
+#contenedorCards .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Ajuste para que todas las imágenes mantengan una misma proporción */
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
